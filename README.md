@@ -1,196 +1,268 @@
-# ॥ ॐ श्री गायत्र्यै नमः ॥
-# पाँच कुण्डीय गायत्री महायज्ञ — डिजिटल आमंत्रण
+<div align="center">
 
-**रविवार, 27 दिसम्बर 2026 · प्रातः 09:00 से सायं 07:30 बजे तक**
-शहीद अविनाश शर्मा उद्यान, शक्ति विहार, चौबे कॉलोनी, सरकण्डा, बिलासपुर, छत्तीसगढ़
+# पाँच कुण्डीय गायत्री महायज्ञ
 
-एक सिनेमाई, मोबाइल-प्रथम (WhatsApp साझा करने योग्य) इंटरैक्टिव देवनागरी आमंत्रण वेबसाइट।
-कोई बैकएंड नहीं — पूर्णतः स्टैटिक साइट (React + Vite + Tailwind CSS v4 + GSAP/ScrollTrigger + Motion + Lucide)।
+**Panch Kundiya Gayatri Mahayajna — Digital Invitation**
 
----
+A cinematic, mobile-first, single-page invitation website for a day-long devotional gathering in Sarkanda, Bilaspur (Chhattisgarh, India) — built to be shared on WhatsApp.
 
-## ✨ अनुभव की झलक
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square)](https://react.dev)
+[![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square)](https://vite.dev)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square)](https://tailwindcss.com)
+[![GSAP](https://img.shields.io/badge/GSAP-3-88CE02?style=flat-square)](https://gsap.com)
+[![Motion](https://img.shields.io/badge/Motion-15-111111?style=flat-square)](https://motion.dev)
+[![Static site](https://img.shields.io/badge/Deploy-Static_site-b5651d?style=flat-square)](#deployment)
 
-1. **प्रवेश-द्वार** — बंद पारंपरिक मंदिर-कपाट, ज्योति पदक (गायत्री परिवार की ज्योति का चित्र), गेंदा-माला, जलते दीपक। **"आमंत्रण खोलें"** दबाने पर मंगल घंटी → कपाट खुलते हैं → दिव्य स्वर्णिम प्रकाश → पुष्प-वर्षा → आमंत्रण का प्रकट होना। "सीधे आमंत्रण देखें" से दृश्य छोड़ा जा सकता है।
-2. **मुख्य आमंत्रण (हीरो)** — शीर्षक, शताब्दी-वर्ष का उपलक्ष्य, तिथि/समय/स्थान, साझा करें एवं कैलेंडर बटन, घूमते मंडल, पैरालैक्स।
-3. **गायत्री महामंत्र** — चारों पंक्तियाँ पंक्ति-दर-पंक्ति प्रकट; ॐ, घूर्णनशील मंडल; **माँ गायत्री, पंडित श्रीराम शर्मा आचार्य, वंदनीया माता भगवती देवी शर्मा** के चित्र-पट (वास्तविक छायाचित्र या सम्मानजनक प्रतीकात्मक चित्र)।
-4. **आमंत्रण पत्र** — कागज़ी निमंत्रण का गरिमामय डिजिटल रूप, तीनों अनुच्छेद, दिनांक/समय/आयोजन स्थल, सजीव **हवन कुण्ड** (ज्वाला, अंगारे, स्फुलिंग, धुआँ)।
-5. **शेष समय** — लाइव काउंटडाउन (दिन/घंटे/मिनट/सेकंड) स्वर्णिम फ्रेम में; आयोजन प्रारंभ होने पर "पावन आयोजन जारी है" (चालू एवं अगला कार्यक्रम) और समापन (सायं 07:30 IST) के बाद "सादर धन्यवाद"।
-6. **कार्यक्रम की रूपरेखा** — स्वर्णिम समयरेखा, स्क्रॉल-प्रकटन; आयोजन के दौरान चालू कार्यक्रम "अभी जारी" के रूप में उभरता है।
-7. **दीप श्रद्धा** — दीप पर स्पर्श → बाती प्रज्वलित, प्रभामंडल, पुष्प-वर्षा, मंगल ध्वनि एवं संदेश: *"आपके जीवन में सुख, शांति एवं समृद्धि का प्रकाश बना रहे।"*
-8. **आयोजन स्थल** — सजीव तोरण-द्वार चित्र, पूरा पता, **Google Maps** खोज (कोई कल्पित निर्देशांक नहीं), **Google Calendar** लिंक एवं **.ics** डाउनलोड।
-9. **आयोजक** — तीनों आयोजक-पटल तथा "एवं / समस्त कॉलोनीवासी / शक्तिविहार चौबे कॉलोनी कल्याण समिति, सरकण्डा।"
-10. **आमंत्रण साझा करें** — WhatsApp पर पूर्व-भरा हुआ संदेश (live URL स्वतः जुड़ता है), लिंक कॉपी (toast सहित), संदेश की झलक।
-11. **समापन** — अनेक जलते दीप, कमल-पंक्ति, पुष्प, "आपकी उपस्थिति ही हमारा सौभाग्य है।", "॥ जय माँ गायत्री ॥", "सादर धन्यवाद।" एवं "आमंत्रण फिर से खोलें"।
-12. **ध्वनि** — कोई ऑटोप्ले नहीं। केवल स्पर्श/क्लिक के बाद: मंगल घंटी, तानपुरा, बाँसुरी-शैली की मंद धुन (Web Audio से निर्मित) अथवा आपकी अपनी royalty-free फ़ाइल। तैरता संगीत-बटन (हिंदी aria-label) कभी भी नियंत्रण देता है।
+<img src="public/og-image.jpg" alt="Invitation preview — Panch Kundiya Gayatri Mahayajna, 27 December 2026" width="760" />
 
-साथ ही: "सूची" मेनू (बड़े स्पर्श-क्षेत्र), ऊपर जाएँ बटन, कीबोर्ड-स्किप लिंक, `prefers-reduced-motion` समर्थन, बिना JS के भी मूल जानकारी (`<noscript>`), Open Graph / Twitter कार्ड।
+</div>
 
 ---
 
-## 🚀 त्वरित प्रारंभ
+## About the Event
 
-आवश्यकता: **Node.js 20+** (विकास हेतु Node 24 पर परीक्षित)
+| | |
+| --- | --- |
+| **Event** | पाँच कुण्डीय गायत्री महायज्ञ (Panch Kundiya Gayatri Mahayajna) |
+| **Occasion** | Centenary year of Vandaniya Mata Bhagwati Devi Ji |
+| **Date** | Sunday, 27 December 2026 |
+| **Time** | 9:00 AM – 7:30 PM IST (UTC+05:30) |
+| **Venue** | Shaheed Avinash Sharma Udyan, Shakti Vihar, Chaube Colony, Sarkanda, Bilaspur, Chhattisgarh |
+| **Organisers** | Shakti Vihar Chaube Colony Kalyan Samiti, Sarkanda — with all colony residents |
+| **Language** | Hindi (Devanagari) guest content · English code and documentation |
+| **Architecture** | Fully static, no backend, no tracking |
+
+All guest-facing text lives in a single configuration file ([`src/data/event.js`](src/data/event.js)) and is intentionally kept in Hindi. This README and the code comments are in English for maintainers.
+
+---
+
+## Highlights
+
+1. **Opening Gate** — a closed traditional temple doorway with the jyoti emblem, marigold garlands and lit diyas. Pressing **"आमंत्रण खोलें"** (Open invitation) rings a ceremonial bell, opens the doors, releases golden light and flower petals, and reveals the invitation. A skip option ("सीधे आमंत्रण देखें") is always available.
+2. **Hero** — event title, centenary occasion, date / time / venue, Share and Add-to-Calendar buttons, rotating mandalas and parallax depth.
+3. **Gayatri Mantra** — the four lines revealed one by one, with a rotating mandala and reverent portrait frames for **Maa Gayatri**, **Pandit Shriram Sharma Acharya** and **Vandaniya Mata Bhagwati Devi Sharma** (real photographs, or dignified symbol art as fallback).
+4. **Invitation Letter** — a stately digital version of the printed invitation with the full text, date, time, venue and a live **havan kund** (flames, embers, sparks, smoke).
+5. **Countdown** — live days / hours / minutes / seconds in gilded frames. During the event it switches to *"पावन आयोजन जारी है"* (the yajna is in progress) with the current and next programme; after 7:30 PM IST it shows a thank-you message.
+6. **Programme Schedule** — a golden timeline with scroll reveals; the session in progress is highlighted as *"अभी जारी"*.
+7. **Diya Experience** — tap the diya to light the wick: halo, petals, a ceremonial chime and a blessing message.
+8. **Venue** — an illustrated ceremonial gateway, the full address, a Google Maps search link (no invented coordinates), a Google Calendar link and an `.ics` download.
+9. **Organisers** — four organiser cards (2×2 on mobile and tablet, four in one row on desktop) followed by *"एवं / समस्त कॉलोनीवासी"* and the committee line.
+10. **Share** — a pre-filled WhatsApp message with the live URL, plus copy-link with a toast confirmation.
+11. **Closing** — rows of lit diyas, lotuses, *"जय माँ गायत्री"*, *"सादर धन्यवाद"* and an option to replay the opening gate.
+12. **Ambient Sound (optional)** — no autoplay. Only after a user gesture: a synthesized tanpura, flute-style melody and temple bells generated with the Web Audio API, or your own royalty-free track. A floating music toggle is available at all times.
+
+Also included: a full-screen **"सूची"** navigation sheet with large touch targets, back-to-top button, keyboard skip link, `prefers-reduced-motion` support, a `<noscript>` fallback with the core event details, and Open Graph / Twitter cards.
+
+---
+
+## Tech Stack
+
+| Layer | Choice |
+| --- | --- |
+| UI | React 19 |
+| Build tool | Vite 8 |
+| Styling | Tailwind CSS v4 (`@tailwindcss/vite`), custom theme tokens in `src/index.css` |
+| Animation | GSAP 3 + ScrollTrigger, Motion (React) |
+| Icons | Lucide React |
+| Fonts | Noto Serif Devanagari, Noto Sans Devanagari, Tiro Devanagari Hindi — self-hosted via `@fontsource` |
+| Audio | Web Audio API (synthesized in `src/lib/audio.js`) |
+| Hosting | Any static host (Vercel, Netlify, GitHub Pages, Cloudflare Pages, etc.) |
+
+No runtime backend, database, analytics or third-party scripts are used.
+
+---
+
+## Quick Start
+
+**Requirements:** Node.js `^20.19.0` or `>=22.12.0` (required by Vite 8; developed and tested on Node 24).
 
 ```bash
+# 1. Install dependencies
 npm install
-npm run dev       # http://localhost:5173
-npm run build     # dist/ में उत्पादन-निर्माण
-npm run preview   # dist/ का स्थानीय पूर्वावलोकन
+
+# 2. Create your environment file
+cp .env.example .env        # Windows PowerShell: Copy-Item .env.example .env
+
+# 3. Start the dev server
+npm run dev                 # http://localhost:5173
 ```
 
-> `npm run dev` `vite --host` चलाता है (उसी नेटवर्क के फ़ोन से `http://<PC-IP>:5173` पर भी खुलता है)।
+| Script | What it does |
+| --- | --- |
+| `npm run dev` | Starts Vite with `--host`, so phones on the same Wi-Fi can open `http://<PC-IP>:5173` |
+| `npm run build` | Produces the production bundle in `dist/` |
+| `npm run preview` | Serves `dist/` locally (`vite preview --host`) |
 
 ---
 
-## ⚙️ कॉन्फ़िगरेशन
+## Configuration
 
-### 1. डिप्लॉय से पहले `.env`
+### 1. Environment variables — `.env`
+
+`.env` is git-ignored; [`.env.example`](.env.example) is committed as a template.
 
 ```env
-# बिना अंतिम "/" के अपना वास्तविक सार्वजनिक पता लिखें
-VITE_SITE_URL=https://your-real-domain.example
-# Vercel / Netlify / कस्टम डोमेन / user GitHub Pages: "/"
-# GitHub Pages project site: "/<repository-name>/"
-VITE_BASE=/
+VITE_SITE_URL=https://your-real-domain.example   # no trailing slash
+VITE_BASE=/                                      # "/<repository-name>/" for GitHub Pages project sites
 ```
 
-- `VITE_SITE_URL` **केवल** कैनोनिकल एवं WhatsApp/Open Graph पूर्वावलोकन (`og:image`, `og:url`) के लिए है। इसे असली डोमेन बनाकर `npm run build` करें, तभी WhatsApp में सुंदर कार्ड दिखेगा।
-- साझा करने वाला लिंक सदैव **live URL** (`window.location.origin + pathname`) से बनता है — अतः `VITE_SITE_URL` भूल गए तो भी भेजा गया लिंक सही खुलेगा।
-- `VITE_BASE` केवल GitHub Pages जैसे sub-path पर आवश्यक है; चित्र/ऑडियो पथ स्वतः base से जुड़ते हैं (`src/lib/url.js`)।
+- `VITE_SITE_URL` is used **only** for the canonical link and the WhatsApp / Open Graph / Twitter preview card (`og:image`, `og:url`). Set it to the real domain and rebuild so shared links show a rich preview card.
+- The **share link itself** is always built from the live page URL (`window.location`), so even if `VITE_SITE_URL` is left as the placeholder, shared links still open the correct site.
+- `VITE_BASE` is only needed for sub-path hosting such as GitHub Pages project sites. Images and audio paths are prefixed automatically via `src/lib/url.js` (`withBase`).
 
-### 2. सारी सामग्री एक ही फ़ाइल में — `src/data/event.js`
+### 2. All content in one file — `src/data/event.js`
 
-शीर्षक, उपलक्ष्य, तिथि/समय (ISO +05:30), स्थान, तीनों अनुच्छेद, महामंत्र, काउंटडाउन-संदेश, 9 कार्यक्रम (शीर्षक/समय/startMin/endMin/icon), दीप-संदेश, आयोजक, साझा-संदेश (`{url}` स्थान पर live URL), समापन-पंक्तियाँ, ध्वनि, UI लेबल एवं नेविगेशन — सब यहीं हैं। कुछ भी बदलने के लिए केवल यही फ़ाइल संपादित करें।
+Titles, occasion, date and time (ISO with `+05:30`), venue, the three invitation paragraphs, the mantra, countdown messages, the nine programme items, diya blessing, organisers, share message, closing lines, audio settings, UI labels and navigation are all defined here. To change any wording or detail, edit only this file.
 
-> कार्यक्रम में कोई नया आयोजन जोड़ते/हटाते समय `startMin`/`endMin` (मध्यरात्रि से IST मिनट) सही रखें; `endMin: null` वाले आयोजन (प्रसाद वितरण, समापन) कभी "अभी जारी" नहीं दिखते।
+> **Note:** Each schedule item has `startMin` / `endMin` (minutes from midnight IST). Update them whenever you add, remove or retime an item. Items with `endMin: null` (e.g. prasad distribution, closing) never show as "in progress".
 
-### 3. पूज्य विभूतियों के वास्तविक छायाचित्र — 📷 PHOTO TO REPLACE
+> **Note:** Because the guest-facing strings are Hindi, keep the existing punctuation (danda `।`, double danda `॥`, matras) intact when editing.
 
-तीनों छायाचित्र `public/images/` में **पहले से सम्मिलित** हैं (विस्तार हेतु `public/images/README.md`)। चित्र बदलने हों तो इन्हीं नामों से नई फ़ाइल रखें या `src/data/event.js` → `mantra.figures` में `image` पथ बदलें:
+### 3. Photographs and emblem
 
-| विभूति | फ़ाइल |
+All images live in `public/images/` and are displayed **as-is** — no filters, AI restyling or distortion. See [`public/images/README.md`](public/images/README.md) (in Hindi) for details.
+
+| Purpose | File |
 | --- | --- |
-| माँ गायत्री | `public/images/ma-gayatri.jpg` |
-| पंडित श्रीराम शर्मा आचार्य | `public/images/shriram-sharma-acharya.jpg` |
-| वंदनीया माता भगवती देवी शर्मा | `public/images/mata-bhagwati-devi.jpg` |
+| Maa Gayatri | `public/images/ma-gayatri.jpg` |
+| Pandit Shriram Sharma Acharya | `public/images/shriram-sharma-acharya.jpg` |
+| Vandaniya Mata Bhagwati Devi Sharma | `public/images/mata-bhagwati-devi.jpg` |
+| Jyoti emblem (site logo) | `public/images/gayatri-pariwar-jyoti.jpg` |
 
-चित्र **मूल रूप में** (बिना किसी फ़िल्टर/विकृति/स्टाइलाइज़ेशन के) दिखते हैं; फ़ाइल न मिलने या लोड न होने पर ॐ/कमल/ज्ञान-दीप आधारित सम्मानजनक प्रतीकात्मक चित्र दिखता है। कोड में `📷 PHOTO TO REPLACE` चिह्न `src/data/event.js`, `src/components/art/PortraitFrame.jsx` एवं `public/images/README.md` में हैं।
+- **Portraits:** replace the file using the same name, or change the path in `src/data/event.js` → `mantra.figures`. If a file is missing or fails to load, a dignified symbol illustration (Om / lotus / lamp) is shown instead. Look for `📷 PHOTO TO REPLACE` markers in `src/data/event.js`, `src/components/art/PortraitFrame.jsx` and `public/images/README.md`.
+- **Jyoti emblem:** shown inside the gold-ringed circular badge in the top bar, opening gate, hero, mantra, invitation, venue, closing and the countdown's ended state. Set the path in `src/data/event.js` → `brand.emblemImage`; set it to an empty string (or let the image fail) to fall back to the ॐ glyph. Focus and framing are controlled by `.om-emblem-photo` in `src/index.css`.
 
-> **ज्योति पदक (लोगो):** `public/images/gayatri-pariwar-jyoti.jpg` (शांतिकुंज / गायत्री परिवार की ज्योति, 736×736) अब साइट के सभी गोल पदकों (शीर्ष-पट्टी, प्रवेश-द्वार, हीरो, गायत्री महामंत्र, आमंत्रण-पत्र, आयोजन स्थल, समापन एवं काउंटडाउन-समाप्ति) के भीतर ॐ के स्थान पर दिखता है। चित्र बदलने के लिए नई फ़ाइल `public/images/` में रखें व `src/data/event.js` → `brand.emblemImage` का पथ बदलें। `emblemImage: ''` करने पर या चित्र लोड न होने पर पुराना ॐ प्रतीक स्वतः दिखता है। (शैली: `src/index.css` → `.om-emblem-photo`, `src/components/art/Ornaments.jsx` → `OmEmblem`)
+### 4. Audio
 
-### 4. ध्वनि / संगीत
+- **Default:** no external audio files. A gentle tanpura, flute-style melody, distant bells and an opening temple bell are synthesized in the browser with the Web Audio API.
+- **Your own track:** add a royalty-free / licensed file at `public/audio/bgm.mp3` and set `audio.bgmUrl: '/audio/bgm.mp3'` in `src/data/event.js` (`audio.volume` controls the level). If the file is unavailable, the app falls back to the synthesised sound automatically. See [`public/audio/README.md`](public/audio/README.md).
+- The user's sound preference is remembered in `localStorage` (`gp-audio-enabled`). The opening gate also offers a "मंगल ध्वनि: चालू/बंद" toggle.
+- **Do not** use copyrighted commercial songs or recordings.
 
-- डिफ़ॉल्ट: ब्राउज़र के Web Audio से निर्मित मंद तानपुरा + बाँसुरी-शैली धुन + दूर की घंटियाँ + शुभारंभ पर मंगल घंटी। **कोई बाहरी ऑडियो फ़ाइल नहीं।**
-- अपना स्वयं का (royalty-free/अधिकृत) संगीत: फ़ाइल `public/audio/bgm.mp3` रखें, `src/data/event.js` में `audio.bgmUrl: '/audio/bgm.mp3'` कर दें। फ़ाइल न चलने पर ऐप स्वतः Web Audio ध्वनि पर लौट आता है। (देखें `public/audio/README.md`)
-- उपयोगकर्ता की ध्वनि-पसंद `localStorage` (`gp-audio-enabled`) में याद रहती है। प्रवेश-द्वार पर भी "मंगल ध्वनि: चालू/बंद" का विकल्प है।
-- ⚠️ कॉपीराइट-युक्त व्यावसायिक गाने/रिकॉर्डिंग न लगाएँ।
+### 5. Social preview assets
 
-### 5. OG चित्र / आइकन
+| File | Size | Purpose |
+| --- | --- | --- |
+| `public/og-image.jpg` | 1200×630, ~130 KB | WhatsApp / Facebook / Twitter preview |
+| `public/apple-touch-icon.png` | 180×180 | iOS home screen icon |
+| `public/favicon.svg` | vector | Browser tab icon |
+| `public/robots.txt` | — | Crawler policy |
 
-- `public/og-image.jpg` (1200×630, ~130 KB) — WhatsApp/Facebook/Twitter पूर्वावलोकन।
-- `public/apple-touch-icon.png` (180×180), `public/favicon.svg`, `public/robots.txt`।
-- OG चित्र बदलना हो तो उसी नाम व आकार (1200×630, JPG/PNG, < 300 KB) की नई फ़ाइल रखें।
-- पृष्ठ के गोल पदक (लोगो) में `public/images/gayatri-pariwar-jyoti.jpg` दिखता है (`brand.emblemImage`); फ़ेविकॉन/OG चित्र अलग स्थिर फ़ाइलें हैं।
+To change the preview image, replace `public/og-image.jpg` with a file of the same name and size (1200×630, JPG/PNG, under 300 KB). The favicon and preview image are static files separate from the in-page emblem (`brand.emblemImage`).
 
 ---
 
-## ☁️ डिप्लॉय
+## Deployment
 
-साइट पूर्णतः स्टैटिक है; `npm run build` से बना `dist/` फ़ोल्डर कहीं भी होस्ट करें।
+The site is fully static. `npm run build` outputs everything to `dist/`.
 
 ### Vercel
-1. रिपॉज़िटरी आयात करें (Framework: Vite; Build: `npm run build`; Output: `dist`)।
-2. `VITE_SITE_URL=https://<project>.vercel.app`, `VITE_BASE=/` सेट करें (या `.env` में लिखकर commit करें) और redeploy करें।
+
+1. Import the repository — Framework preset **Vite**, build command `npm run build`, output directory `dist`.
+2. Add environment variables `VITE_SITE_URL=https://<project>.vercel.app` and `VITE_BASE=/`, then redeploy.
 
 ### Netlify
-1. Build command `npm run build`, Publish directory `dist`।
-2. Environment variables में `VITE_SITE_URL`, `VITE_BASE=/` सेट करें।
+
+1. Build command `npm run build`, publish directory `dist`.
+2. Add `VITE_SITE_URL` and `VITE_BASE=/` under **Environment variables**, then redeploy.
 
 ### GitHub Pages
-1. `.env` में:
+
+1. Set these values in `.env` (or as build-time variables):
+
    ```env
-   VITE_SITE_URL=https://<username>.github.io/<repository-name>
-   VITE_BASE=/<repository-name>/
+   VITE_SITE_URL=https://yaduraj21.github.io/gayatri_pariwar
+   VITE_BASE=/gayatri_pariwar/
    ```
-2. `npm run build` करें और `dist/` की सामग्री `gh-pages` शाखा (या Pages आर्टिफ़ैक्ट) पर प्रकाशित करें।
-   उदा. `npx gh-pages -d dist` (पहले `npm i -D gh-pages`)।
 
-### अन्य होस्टिंग
-`dist/` की सभी फ़ाइलें किसी भी स्टैटिक होस्ट (Cloudflare Pages, Firebase Hosting, S3, cPanel आदि) पर अपलोड करें। कस्टम डोमेन/रूट पर `VITE_BASE=/` रखें।
+2. Build and publish the contents of `dist/` to the `gh-pages` branch (for example with `npx gh-pages -d dist` after installing `gh-pages`, or via your preferred Pages workflow), then enable Pages for that branch in repository settings.
 
----
+Because this is a single-page site with in-page anchors only, no SPA rewrite rules are required.
 
-## 🔍 डिप्लॉय के बाद जाँच-सूची
+### Other static hosts
 
-- [ ] `.env` में असली `VITE_SITE_URL` (व बेस) डालकर पुनः build/deploy किया।
-- [ ] WhatsApp में लिंक भेजकर पूर्वावलोकन-कार्ड (शीर्षक, विवरण, चित्र) दिखा — [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) से कैश ताज़ा कर सकते हैं।
-- [ ] मोबाइल पर "आमंत्रण खोलें", दीप-स्पर्श, "सूची", "आमंत्रण साझा करें", "लिंक कॉपी करें", Maps एवं Calendar बटन जाँचे।
-- [ ] आवश्यक हो तो `public/images/` के तीनों छायाचित्र बदले (`📷 PHOTO TO REPLACE` चिह्न देखें); गोल पदक का चित्र बदलना हो तो `brand.emblemImage` का पथ बदलें।
-- [ ] कार्यक्रम-सूची, तिथि/समय एवं आयोजक `src/data/event.js` से मिलान किए।
+Upload everything inside `dist/` to Cloudflare Pages, Firebase Hosting, S3 + CDN, cPanel, etc. For a custom domain or root hosting keep `VITE_BASE=/`.
 
 ---
 
-## 🧱 परियोजना-संरचना
+## Post-Deploy Checklist
 
-```
-├─ index.html                 # lang="hi", SEO/OG/Twitter मेटा, noscript
-├─ .env                       # VITE_SITE_URL, VITE_BASE
+- [ ] `.env` contains the real `VITE_SITE_URL` (and correct `VITE_BASE`), and the site was rebuilt and redeployed.
+- [ ] The link was sent on WhatsApp and the preview card (title, description, image) appeared — use [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) to refresh cached previews if needed.
+- [ ] On a phone: "आमंत्रण खोलें", diya tap, "सूची", "आमंत्रण साझा करें", "लिंक कॉपी करें", Google Maps and Google Calendar buttons all work.
+- [ ] If needed, the portraits in `public/images/` were replaced (see `📷 PHOTO TO REPLACE`) and the emblem image is set via `brand.emblemImage`.
+- [ ] Schedule items, date/time and organisers in `src/data/event.js` were double-checked.
+
+---
+
+## Project Structure
+
+```text
+├─ index.html                  # lang="hi", SEO + Open Graph/Twitter meta, <noscript> fallback
+├─ .env.example                # Template for VITE_SITE_URL and VITE_BASE
+├─ vite.config.js              # React + Tailwind plugins, base path, vendor chunking
 ├─ public/
 │  ├─ favicon.svg, apple-touch-icon.png, og-image.jpg, robots.txt
-│  ├─ images/README.md        # छायाचित्र निर्देश
-│  └─ audio/README.md         # संगीत निर्देश
+│  ├─ images/                  # Portraits + jyoti emblem, and images/README.md
+│  └─ audio/                   # Optional bgm.mp3 location, and audio/README.md
 └─ src/
-   ├─ main.jsx                # फ़ॉन्ट आयात + रेंडर
-   ├─ App.jsx                 # द्वार-चरण, अनुभाग-क्रम, inert/स्क्रॉल-लॉक
-   ├─ index.css               # टेलविंड v4 थीम, घटक-वर्ग, कीफ्रेम्स, reduced-motion
-   ├─ data/event.js           # ★ समस्त केन्द्रीय सामग्री
-   ├─ audio/AudioProvider.jsx # ध्वनि-संदर्भ (केवल स्पर्श के बाद)
-   ├─ hooks/                  # useCountdown, usePrefersReducedMotion
-   ├─ lib/                    # audio, calendar, share, time, gsap, mandala, garland, patterns, url
+   ├─ main.jsx                 # Font imports + React root
+   ├─ App.jsx                  # Gate state, section order, inert/scroll lock management
+   ├─ index.css                # Tailwind v4 theme tokens, components, keyframes, reduced-motion
+   ├─ data/event.js            # Single source of truth for all event content
+   ├─ audio/AudioProvider.jsx  # Audio context provider (starts only after user gesture)
+   ├─ hooks/                   # useCountdown, usePrefersReducedMotion
+   ├─ lib/                     # audio, calendar, share, time, gsap, mandala, garland, patterns, url
    └─ components/
       ├─ OpeningGate.jsx, AmbientCanvas.jsx
-      ├─ art/                 # Diya, HavanKund, Ornaments, PortraitFrame, VenueScene, Emblems, ScheduleIcons
-      ├─ layout/              # TopBar, MenuSheet, MusicToggle, BackToTop
-      ├─ sections/            # Hero, Mantra, Invitation, Countdown, Schedule, Diya, Venue, Organizers, Share, Closing
-      └─ ui/                  # Reveal (GSAP ScrollTrigger), SectionHeading
+      ├─ art/                  # Diya, HavanKund, Ornaments, PortraitFrame, VenueScene, Emblems, ScheduleIcons
+      ├─ layout/               # TopBar, MenuSheet, MusicToggle, BackToTop
+      ├─ sections/             # Hero, Mantra, Invitation, Countdown, Schedule, Diya, Venue, Organizers, Share, Closing
+      └─ ui/                   # Reveal (GSAP ScrollTrigger), SectionHeading
 ```
 
 ---
 
-## 🎨 डिज़ाइन एवं तकनीकी टिप्पणियाँ
+## Design & Engineering Notes
 
-- **रंग**: गहरा मैरून (`#220509`–`#9a3342`), केसरिया (`#fb9f3e`–`#d4650f`), प्राचीन स्वर्ण (`#fbf0d5`–`#8a5d20`), आइवरी/क्रीम, सिंदूरी; सब `src/index.css` के `@theme` टोकन में।
-- **फ़ॉन्ट**: Noto Serif Devanagari (शीर्षक), Tiro Devanagari Hindi (मंत्र/अनुच्छेद), Noto Sans Devanagari (UI) — `@fontsource` से **स्व-होस्टेड** (कोई Google Fonts नेटवर्क-निर्भरता नहीं)।
-- **मंडल/माला**: SVG data-URI पृष्ठभूमि (`src/lib/mandala.js`, `garland.js`) — हल्का DOM; घुमाव केवल CSS से।
-- **पंखुड़ियाँ/कण**: एक ही fixed Canvas (`AmbientCanvas.jsx`), pre-rendered sprites, DPR सीमा, ~30fps, टैब छिपने पर रुकता है; `window` घटना `gp:petals` (`{mode:'rain'|'fountain', count, x, y}`) से नियंत्रित; `reduced-motion` पर पूर्णतः बंद।
-- **सामग्री सदैव सुलभ**: कोई भी पाठ CSS में `opacity:0` से छिपाया नहीं गया; प्रकटन-अवस्थाएँ केवल JS/GSAP से लागू होती हैं, अतः एनिमेशन/JS विफल होने पर भी सब दिखता है। बिना JS `<noscript>` में मुख्य जानकारी।
-- **Reduced motion**: `prefers-reduced-motion: reduce` पर द्वार तुरंत खुलता है, सभी एनिमेशन/घुमाव/पंखुड़ियाँ बंद, ज्वालाएँ स्थिर व दृश्य, समयरेखा पूर्ण।
-- **समय-गणना**: सभी गणनाएँ epoch (ms) पर, IST (UTC+05:30) आधारित — उपयोगकर्ता के डिवाइस टाइमज़ोन से स्वतंत्र। आयोजन: `2026-12-27T09:00:00+05:30` से `2026-12-27T19:30:00+05:30`।
-- **z-index क्रम**: Canvas 86 (केवल दृश्य) → TopBar 80 → BackToTop 81 → MusicToggle 82 → प्रवेश-द्वार 85 → सूची-शीट 100 → Toast 110।
-- **पहुँच (a11y)**: सेमांटिक भूमि/शीर्षक, स्किप-लिंक, द्वार खुलने तक मुख्य भाग `inert`, Escape से सूची/द्वार बंद, स्पष्ट फ़ोकस-रिंग, बटनों में हिंदी `aria-label`, सूचनाओं हेतु `aria-live`, स्पर्श-लक्ष्य ≥ 44px।
-- **सुरक्षा/गोपनीयता**: कोई बैकएंड, कोई ट्रैकिंग/विश्लेषण नहीं; सभी लिंक सुरक्षित `noopener noreferrer` सहित।
-
----
-
-## 🧪 परीक्षण (जो किया गया)
-
-- `npm run build` — सफल (Vite 8 + Tailwind v4)।
-- हेडलेस Chrome (Playwright) पर 360×800, 390×844 एवं 1440×900:
-  - द्वार-दृश्य, खुलने का मध्य-क्षण, हीरो, सभी 10 अनुभाग, मेनू-शीट, समापन।
-  - क्षैतिज स्क्रॉल नहीं (`scrollWidth === innerWidth`), कंसोल त्रुटि नहीं।
-  - दीप-स्पर्श (प्रज्वलित + संदेश), सूची से नेविगेशन, लिंक कॉपी (क्लिपबोर्ड + toast), WhatsApp/Maps/Calendar href की जाँच।
-  - काउंटडाउन की तीनों अवस्थाएँ (पूर्व 20 दिसम्बर, जारी 11:30 व 16:45, सम्पन्न 19:31) — क्रमशः 0/1/0 सक्रिय कार्यक्रम; समापन-संदेश।
-  - `prefers-reduced-motion` में तत्काल प्रवेश, स्थिर ज्वालाएँ, पंखुड़ी-रहित दृश्य।
-  - द्वार "फिर से खोलें" पर पुनः-लॉक एवं शीर्ष पर वापसी।
+- **Palette:** deep maroon (`#220509`–`#9a3342`), saffron (`#fb9f3e`–`#d4650f`), antique gold (`#fbf0d5`–`#8a5d20`), ivory/cream, vermilion — all defined as Tailwind v4 `@theme` tokens in `src/index.css`.
+- **Typography:** Noto Serif Devanagari for headings, Tiro Devanagari Hindi for the mantra and invitation prose, Noto Sans Devanagari for UI. All self-hosted through `@fontsource`, so there are no runtime Google Fonts requests.
+- **Mandalas and garlands:** lightweight SVG data-URI backgrounds (`src/lib/mandala.js`, `src/lib/garland.js`); rotation is pure CSS.
+- **Petals and particles:** a single fixed canvas (`AmbientCanvas.jsx`) with pre-rendered sprites, capped device pixel ratio, roughly 30 fps, paused when the tab is hidden. Triggered through the `gp:petals` window event (`{ mode: 'rain' | 'fountain', count, x, y }`) and disabled entirely under reduced motion.
+- **Content always accessible:** no text is hidden with CSS `opacity: 0` by default; reveal states are applied only by GSAP, so content stays visible even if animations or JavaScript fail. Without JavaScript, the `<noscript>` block shows the essential event information.
+- **Reduced motion:** with `prefers-reduced-motion: reduce`, the gate opens instantly, animations/rotation/petals are disabled, flames remain steady and visible, and the timeline is fully shown.
+- **Time handling:** all calculations use epoch milliseconds anchored to IST (UTC+05:30), independent of the visitor's device timezone. The event runs from `2026-12-27T09:00:00+05:30` to `2026-12-27T19:30:00+05:30`.
+- **Devanagari rendering:** gradient-clipped headings add `padding-block: 0.3em; margin-block: -0.3em` so matras are never clipped, and countdown digits use a same-direction slot roll so adjacent digits never overlap mid-transition.
+- **Stacking order:** ambient canvas 86 (visual only) → top bar 80 → back-to-top 81 → music toggle 82 → opening gate 85 → menu sheet 100 → toast 110 → skip link 120.
+- **Accessibility:** semantic landmarks and headings, skip link, main content marked `inert` until the gate opens, Escape closes the menu/gate, visible focus rings, Hindi `aria-label`s on icon buttons, `aria-live` announcements, and touch targets of at least 44 px.
+- **Privacy & security:** no backend, no analytics or tracking; all external links use `rel="noopener noreferrer"`.
 
 ---
 
-## 📄 लाइसेंस / श्रेय
+## Quality Assurance
 
-- कोड: आयोजन समिति के उपयोग हेतु स्वतंत्र रूप से संपादन योग्य।
-- फ़ॉन्ट: Noto Serif Devanagari, Noto Sans Devanagari, Tiro Devanagari Hindi — SIL Open Font License 1.1 (`@fontsource`)।
-- आइकन: Lucide (ISC)। एनिमेशन: GSAP (ScrollTrigger), Motion (MIT)।
-- सभी ध्वनियाँ Web Audio API से मूल रूप से निर्मित — कोई तृतीय-पक्ष रिकॉर्डिंग नहीं।
+Verified on a production build with headless Chrome (Playwright) at 360×800, 390×844 and 1440×900 (plus tablet/desktop checks for the organisers grid):
 
-॥ जय माँ गायत्री ॥
+- Opening gate scene, mid-open moment, hero, all ten sections, menu sheet and closing.
+- No horizontal scroll at any tested width (`scrollWidth === innerWidth`) and no console errors.
+- Diya tap (flame + message), menu navigation, copy-link (clipboard + toast), and WhatsApp / Google Maps / Google Calendar link checks, including the `.ics` download.
+- Countdown in all states — before the event (20 Dec), live (11:30 AM and 4:45 PM) and ended (7:31 PM) — with the correct 0 / 1 / 0 active schedule items and the right ended message.
+- `prefers-reduced-motion`: instant entry, steady flames, no petals.
+- Re-opening the gate from the closing section re-locks the page and returns to the top.
+- Emblem photo loads in every badge with the ॐ glyph available as fallback.
+
+---
+
+## Credits & License
+
+- **Code:** freely editable for use by the organising committee. Please retain the credits below.
+- **Fonts:** Noto Serif Devanagari, Noto Sans Devanagari and Tiro Devanagari Hindi — SIL Open Font License 1.1 (via `@fontsource`).
+- **Libraries:** Lucide (ISC), GSAP incl. ScrollTrigger, Motion (MIT), React (MIT), Vite (MIT), Tailwind CSS (MIT).
+- **Audio:** all sounds are synthesized in the browser with the Web Audio API; no third-party recordings are included.
+- **Photographs:** provided by the organising committee for this invitation. Please ensure you hold the rights to any replacement images you add.
+
+<div align="center">
+
+**॥ जय माँ गायत्री ॥**
+
+</div>
