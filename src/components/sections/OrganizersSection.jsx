@@ -1,4 +1,6 @@
+import { useState } from 'react';
 import { EVENT } from '../../data/event';
+import { withBase } from '../../lib/url';
 import { mandalaChakra, mandalaLotus } from '../../lib/mandala';
 import { KalashEmblem, LotusEmblem } from '../art/Emblems';
 import { OrnamentDivider, ScallopDivider } from '../art/Ornaments';
@@ -8,6 +10,52 @@ import SectionHeading from '../ui/SectionHeading';
 const M_BG = mandalaLotus({ color: '#b07c2c' });
 const M_BG2 = mandalaChakra({ color: '#b07c2c' });
 const EMBLEMS = { lotus: LotusEmblem, kalash: KalashEmblem };
+
+/**
+ * आयोजक का गोल चित्र-पदक।
+ * 📷 PHOTO TO REPLACE — चित्र `src/data/event.js` → `organizers.list[].image`
+ * से आता है (फ़ाइलें `public/images/` में)। चित्र मूल रूप में, बिना किसी
+ * फ़िल्टर के, दिखता है; पथ खाली होने या चित्र लोड न होने पर कमल / कलश पदक
+ * स्वतः दिखाई देता है।
+ */
+function OrganizerPortrait({ person }) {
+  const [failed, setFailed] = useState(false);
+  const Emblem = EMBLEMS[person.emblem] || LotusEmblem;
+  const showPhoto = Boolean(person.image) && !failed;
+
+  return (
+    <span
+      className="relative flex h-[68px] w-[68px] flex-none items-center justify-center overflow-hidden rounded-full border-2 border-gold-500 text-gold-200 shadow-[inset_0_0_0_3px_rgba(30,5,9,0.85),inset_0_0_0_4px_rgba(227,178,90,0.45),0_12px_22px_-10px_rgba(60,20,10,0.55)] sm:h-[86px] sm:w-[86px]"
+      style={{
+        background:
+          'radial-gradient(circle at 34% 26%, #832a39 0%, #52111c 48%, #2b070c 100%)',
+      }}
+      aria-hidden="true"
+    >
+      {showPhoto ? (
+        <>
+          <img
+            src={withBase(person.image)}
+            alt=""
+            loading="lazy"
+            decoding="async"
+            draggable="false"
+            className="h-full w-full object-cover"
+            style={{
+              objectPosition: person.imagePosition || '50% 20%',
+              transform: person.imageScale ? `scale(${person.imageScale})` : undefined,
+            }}
+            onError={() => setFailed(true)}
+          />
+          {/* स्वर्णिम आंतरिक वलय — चित्र के ऊपर पारभासी छाया */}
+          <span className="pointer-events-none absolute inset-0 rounded-full shadow-[inset_0_0_0_2px_rgba(255,228,172,0.6),inset_0_0_12px_2px_rgba(30,5,9,0.4)]" />
+        </>
+      ) : (
+        <Emblem className="h-8 w-8 sm:h-11 sm:w-11" />
+      )}
+    </span>
+  );
+}
 
 export default function OrganizersSection() {
   const org = EVENT.organizers;
@@ -61,46 +109,34 @@ export default function OrganizersSection() {
           y={34}
           duration={0.9}
         >
-          {org.list.map((person) => {
-            const Emblem = EMBLEMS[person.emblem] || LotusEmblem;
-            return (
-              <article key={person.name} className="org-frame h-full">
-                <div className="org-frame-inner flex h-full flex-col items-center px-2 pb-4 pt-5 sm:px-[1.1rem] sm:pb-[1.6rem] sm:pt-[1.9rem] lg:px-3 xl:px-[1.1rem]">
-                  <span
-                    className="relative flex h-14 w-14 flex-none items-center justify-center rounded-full border-2 border-gold-500 text-gold-200 shadow-[inset_0_0_0_3px_rgba(30,5,9,0.85),inset_0_0_0_4px_rgba(227,178,90,0.45),0_12px_22px_-10px_rgba(60,20,10,0.55)] sm:h-[74px] sm:w-[74px]"
-                    style={{
-                      background:
-                        'radial-gradient(circle at 34% 26%, #832a39 0%, #52111c 48%, #2b070c 100%)',
-                    }}
-                    aria-hidden="true"
-                  >
-                    <Emblem className="h-8 w-8 sm:h-11 sm:w-11" />
-                  </span>
+          {org.list.map((person) => (
+            <article key={person.name} className="org-frame h-full">
+              <div className="org-frame-inner flex h-full flex-col items-center px-2 pb-4 pt-5 sm:px-[1.1rem] sm:pb-[1.6rem] sm:pt-[1.9rem] lg:px-3 xl:px-[1.1rem]">
+                <OrganizerPortrait person={person} />
 
-                  <span className="mt-3 inline-flex max-w-full items-center justify-center rounded-full border border-saffron-500/45 bg-saffron-100 px-2 py-0.5 text-center font-sans text-[0.68rem] font-bold leading-tight text-saffron-700 sm:mt-4 sm:px-3.5 sm:py-1 sm:text-[0.82rem] sm:leading-normal sm:tracking-wide lg:px-2.5 lg:text-[0.75rem] lg:tracking-normal xl:px-3.5 xl:text-[0.82rem] xl:tracking-wide">
-                    {person.role}
-                  </span>
+                <span className="mt-3 inline-flex max-w-full items-center justify-center rounded-full border border-saffron-500/45 bg-saffron-100 px-2 py-0.5 text-center font-sans text-[0.68rem] font-bold leading-tight text-saffron-700 sm:mt-4 sm:px-3.5 sm:py-1 sm:text-[0.82rem] sm:leading-normal sm:tracking-wide lg:px-2.5 lg:text-[0.75rem] lg:tracking-normal xl:px-3.5 xl:text-[0.82rem] xl:tracking-wide">
+                  {person.role}
+                </span>
 
-                  <h3 className="mt-2 font-serif text-[1.08rem] font-extrabold leading-snug text-maroon-900 sm:mt-2.5 sm:text-[1.38rem]">
-                    {person.name}
-                  </h3>
+                <h3 className="mt-2 font-serif text-[1.08rem] font-extrabold leading-snug text-maroon-900 sm:mt-2.5 sm:text-[1.38rem]">
+                  {person.name}
+                </h3>
 
-                  <span
-                    className="mx-auto mt-2.5 flex w-16 items-center justify-center gap-1.5 text-gold-600 sm:mt-3 sm:w-24"
-                    aria-hidden="true"
-                  >
-                    <span className="h-px flex-1 bg-gradient-to-r from-transparent to-gold-500/70" />
-                    <span className="h-1.5 w-1.5 rotate-45 bg-gold-500" />
-                    <span className="h-px flex-1 bg-gradient-to-l from-transparent to-gold-500/70" />
-                  </span>
+                <span
+                  className="mx-auto mt-2.5 flex w-16 items-center justify-center gap-1.5 text-gold-600 sm:mt-3 sm:w-24"
+                  aria-hidden="true"
+                >
+                  <span className="h-px flex-1 bg-gradient-to-r from-transparent to-gold-500/70" />
+                  <span className="h-1.5 w-1.5 rotate-45 bg-gold-500" />
+                  <span className="h-px flex-1 bg-gradient-to-l from-transparent to-gold-500/70" />
+                </span>
 
-                  <p className="mt-2 font-sans text-[0.8rem] font-medium leading-relaxed text-maroon-800/90 sm:mt-2.5 sm:text-[0.95rem]">
-                    {person.org}
-                  </p>
-                </div>
-              </article>
-            );
-          })}
+                <p className="mt-2 font-sans text-[0.8rem] font-medium leading-relaxed text-maroon-800/90 sm:mt-2.5 sm:text-[0.95rem]">
+                  {person.org}
+                </p>
+              </div>
+            </article>
+          ))}
         </Reveal>
 
         {/* एवं समस्त कॉलोनीवासी */}

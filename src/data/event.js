@@ -149,8 +149,8 @@ export const EVENT = {
       {
         id: 'amritasan',
         title: 'अमृतासन (भोग प्रसाद)',
-        time: 'दोपहर 02 बजे से 03 बजे तक',
-        startMin: 14 * 60,
+        time: 'दोपहर 01:30 बजे से 03 बजे तक',
+        startMin: 13 * 60 + 30,
         endMin: 15 * 60,
         icon: 'prasad',
       },
@@ -196,20 +196,20 @@ export const EVENT = {
       */
       {
         id: 'prasad-vitaran',
-        title: 'प्रसाद वितरण',
+        title: 'प्रसाद वितरण एवं समापन',
         time: 'सायं 07:30 बजे',
         startMin: 19 * 60 + 30,
         endMin: null,
         icon: 'prasad-hand',
       },
-      {
+      /*{
         id: 'samapan',
         title: 'समापन',
         time: 'सायं 07:30 बजे',
         startMin: 19 * 60 + 30,
         endMin: null,
         icon: 'conch',
-      },
+      },*/
     ],
   },
 
@@ -221,7 +221,14 @@ export const EVENT = {
     message: 'आपके जीवन में सुख, शांति एवं समृद्धि का प्रकाश बना रहे।',
   },
 
-  /* ── आयोजक ─────────────────────────────────────────────── */
+  /* ── आयोजक ───────────────────────────────────────────────
+     📷 PHOTO TO REPLACE — आयोजकों के चित्र (गोल फ़्रेम में)
+     प्रत्येक आयोजक का चित्र `public/images/` में रखा है और `image:` पथ से
+     जुड़ता है। 📷 चित्र बदलने हेतु उसी नाम से फ़ाइल बदलें या यहाँ पथ बदलें।
+     - `imagePosition`: `object-position` (चेहरा फ़्रेम में ऊपर-नीचे) — डिफ़ॉल्ट '50% 20%'
+     - `imageScale`: चित्र को थोड़ा बड़ा करके किनारे काटने हेतु (जैसे सफ़ेद
+       कोनों वाले गोल चित्र के लिए)
+     `image: ''` करने पर या चित्र लोड न होने पर कमल / कलश पदक दिखता है। */
   organizers: {
     heading: 'सादर आमंत्रणकर्ता',
     list: [
@@ -230,24 +237,33 @@ export const EVENT = {
         role: 'अध्यक्ष',
         org: 'माँ अन्नपूर्णा महिला मण्डल',
         emblem: 'lotus',
+        image: '/images/annapoorna.jpeg', // 📷 PHOTO TO REPLACE — public/images/annapoorna.jpeg
+        imagePosition: '50% 12%',
       },
       {
         name: 'श्रीमती शकुंतला साहू',
         role: 'संरक्षक',
         org: 'माँ अन्नपूर्णा महिला मण्डल',
         emblem: 'lotus',
+        image: '/images/shakuntala.jpeg', // 📷 PHOTO TO REPLACE — public/images/shakuntala.jpeg
+        imagePosition: '50% 8%',
       },
       {
         name: 'श्रीमती लता यादव',
         role: 'संरक्षक',
         org: 'माँ अन्नपूर्णा महिला मण्डल',
         emblem: 'lotus',
+        image: '/images/lata.jpeg', // 📷 PHOTO TO REPLACE — public/images/lata.jpeg
+        imagePosition: '50% 8%', // चित्र के ऊपर-नीचे की काली पट्टियाँ फ़्रेम से बाहर रहती हैं
       },
       {
         name: 'डॉ. शंकर यादव',
         role: 'संयोजक / अध्यक्ष',
-        org: 'शक्तिविहार चौबे कॉलोनी',
+        org: 'शक्तिविहार चौबे कॉलोनी कल्याण समिति',
         emblem: 'kalash',
+        image: '/images/jai_shankar.jpeg', // 📷 PHOTO TO REPLACE — public/images/jai_shankar.jpeg
+        imagePosition: '50% 50%',
+        imageScale: 1.14, // गोल चित्र के बाहर के सफ़ेद कोने फ़्रेम से बाहर रहें
       },
     ],
     and: 'एवं',
