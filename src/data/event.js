@@ -27,7 +27,7 @@ export const EVENT = {
   salutation: 'सादर आमंत्रण',
   title: 'पाँच कुण्डीय गायत्री महायज्ञ',
   titleLines: ['पाँच कुण्डीय', 'गायत्री महायज्ञ'],
-  occasion: 'वंदनीया माता भगवती देवी जी के शताब्दी वर्ष के उपलक्ष्य में',
+  occasion: 'वंदनीया माता भगवती देवी जी के जन्म शताब्दी वर्ष के उपलक्ष्य में',
 
   /* ── तिथि एवं समय (ISO +05:30 = भारतीय मानक समय) ─────────── */
   startISO: START_ISO,
@@ -55,10 +55,10 @@ export const EVENT = {
   invitation: {
     heading: 'सादर आमंत्रण',
     title: 'पाँच कुण्डीय गायत्री महायज्ञ',
-    occasion: 'वंदनीया माता भगवती देवी जी के शताब्दी वर्ष के उपलक्ष्य में',
+    occasion: 'वंदनीया माता भगवती देवी जी के जन्म शताब्दी वर्ष के उपलक्ष्य में',
     greeting: 'प्रिय स्वजन,',
     paragraphs: [
-      'अत्यंत हर्ष के साथ आपको अवगत कराते हैं कि वंदनीया माता भगवती देवी जी के शताब्दी वर्ष के उपलक्ष्य में पाँच कुण्डीय गायत्री महायज्ञ एवं विभिन्न आध्यात्मिक एवं सामाजिक कार्यक्रमों का आयोजन किया जा रहा है।',
+      'अत्यंत हर्ष के साथ आपको अवगत कराते हैं कि वंदनीया माता भगवती देवी जी के जन्म शताब्दी वर्ष के उपलक्ष्य में पाँच कुण्डीय गायत्री महायज्ञ एवं विभिन्न आध्यात्मिक एवं सामाजिक कार्यक्रमों का आयोजन किया जा रहा है।',
       'इस पावन अवसर पर आप सपरिवार सादर आमंत्रित हैं।',
       'आपकी गरिमामयी उपस्थिति इस आयोजन को और भी मंगलमय बनाएगी।',
     ],
@@ -233,28 +233,12 @@ export const EVENT = {
     heading: 'सादर आमंत्रणकर्ता',
     list: [
       {
-        name: 'डॉ. अन्नपूर्णा यादव',
-        role: 'अध्यक्ष',
-        org: 'माँ अन्नपूर्णा महिला मण्डल',
-        emblem: 'lotus',
-        image: '/images/annapoorna.jpeg', // 📷 PHOTO TO REPLACE — public/images/annapoorna.jpeg
-        imagePosition: '50% 12%',
-      },
-      {
         name: 'श्रीमती शकुंतला साहू',
         role: 'संरक्षक',
-        org: 'माँ अन्नपूर्णा महिला मण्डल',
+        org: 'माँ अन्नपूर्णा प्रज्ञा महिला मण्डल',
         emblem: 'lotus',
         image: '/images/shakuntala.jpeg', // 📷 PHOTO TO REPLACE — public/images/shakuntala.jpeg
         imagePosition: '50% 8%',
-      },
-      {
-        name: 'श्रीमती लता यादव',
-        role: 'संरक्षक',
-        org: 'माँ अन्नपूर्णा महिला मण्डल',
-        emblem: 'lotus',
-        image: '/images/lata.jpeg', // 📷 PHOTO TO REPLACE — public/images/lata.jpeg
-        imagePosition: '50% 8%', // चित्र के ऊपर-नीचे की काली पट्टियाँ फ़्रेम से बाहर रहती हैं
       },
       {
         name: 'डॉ. शंकर यादव',
@@ -264,6 +248,22 @@ export const EVENT = {
         image: '/images/jai_shankar.jpeg', // 📷 PHOTO TO REPLACE — public/images/jai_shankar.jpeg
         imagePosition: '50% 50%',
         imageScale: 1.14, // गोल चित्र के बाहर के सफ़ेद कोने फ़्रेम से बाहर रहें
+      },
+      {
+        name: 'डॉ. अन्नपूर्णा यादव',
+        role: 'अध्यक्ष',
+        org: 'माँ अन्नपूर्णा प्रज्ञा महिला मण्डल',
+        emblem: 'lotus',
+        image: '/images/annapoorna.jpeg', // 📷 PHOTO TO REPLACE — public/images/annapoorna.jpeg
+        imagePosition: '50% 12%',
+      },
+      {
+        name: 'श्रीमती लता यादव',
+        role: 'सचिव',
+        org: 'माँ अन्नपूर्णा प्रज्ञा महिला मण्डल',
+        emblem: 'lotus',
+        image: '/images/lata.jpeg', // 📷 PHOTO TO REPLACE — public/images/lata.jpeg
+        imagePosition: '50% 8%', // चित्र के ऊपर-नीचे की काली पट्टियाँ फ़्रेम से बाहर रहती हैं
       },
     ],
     and: 'एवं',
